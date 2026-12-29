@@ -26,3 +26,27 @@ This project uses Agile requirement engineering.
 - Faculty Coordinator
 - System Tester
 - Management
+- ## User Stories 
+1. Student Registration 
+2. Student Login 
+3. View Upcoming Events 
+4. Event Registration 
+5. Add New Event 
+6. Approve Participation 
+7. View Participation Reports 
+8. Update or Delete Events
+
+## Defination of Ready 
+-Clear user story 
+- Acceptance criteria defined
+- Priority assigned 
+- Dependencies identified
+-  Estimated by team 
+## Definition of Done
+- Code completed
+- Testing completed
+- Code reviewed
+- Changes merged
+- Documentation updated
+- Deployed to test environment
+- 
